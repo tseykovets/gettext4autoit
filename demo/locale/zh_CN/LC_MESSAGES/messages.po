@@ -1,0 +1,42 @@
+# Chinese translations for Demo of gettext for package
+# Demo of gettext for 软件包的简体中文翻译.
+# Copyright (C) 2026 THE Demo of gettext for'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the Demo of gettext for AutoIt package.
+# <EMAIL@ADDRESS>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo of gettext for AutoIt\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-25 01:07+0300\n"
+"PO-Revision-Date: 2026-12-25 01:33+0300\n"
+"Last-Translator: Nikita Tseykovets <tseikovets@rambler.ru>\n"
+"Language-Team: Chinese (simplified)\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=GBK\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Poedit 3.9\n"
+
+#: demo/main.au3:33
+msgid "Demo of gettext for AutoIt"
+msgstr "gettext 在 AutoIt 中的演示"
+
+#: demo/main.au3:36
+#, c-format
+msgid "%i localization language is available."
+msgid_plural "%i localization languages are available."
+msgstr[0] "可用 %i 种本地化语言"
+
+#: demo/main.au3:40
+msgid "&Language"
+msgstr "语言"
+
+#: demo/main.au3:47
+msgid "&Restart"
+msgstr "重启"
+
+#: demo/main.au3:48
+msgid "&Exit"
+msgstr "退出"
