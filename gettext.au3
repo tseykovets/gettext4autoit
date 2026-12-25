@@ -73,7 +73,7 @@ EndFunc   ;==>_
 ;                  + with the appropriate parameters before calling _gettext_Init().
 ; Related .......: _gettext_Deinit, _gettext_Gettext, _gettext_Init, _gettext_NGettext
 ; Link ..........: 
-; Example .......: No
+; Example .......: Yes
 ; ===============================================================================================================================
 Func _gettext_Conf($sLibDir = Default, $sLocaleDir = Default, $sDomain = Default)
 	If $sLibDir <> Default Then $__g_sGettextLibDir = $sLibDir
@@ -92,7 +92,7 @@ EndFunc   ;==>_gettext_Conf
 ; Remarks .......: During deinitialization, the gettext system DLL (libintl-8.dll)--which was opened during initialization--is closed.
 ; Related .......: _gettext_Conf, _gettext_Gettext, _gettext_Init, _gettext_NGettext
 ; Link ..........: 
-; Example .......: No
+; Example .......: Yes
 ; ===============================================================================================================================
 Func _gettext_Deinit()
 	If $__g_hGettextLibintl <> 0 Then
@@ -120,7 +120,7 @@ EndFunc   ;==>_gettext_Deinit
 ;                  + for translation, and without them auto-discovery won't work.
 ; Related .......: _gettext_Conf, _gettext_Deinit, _gettext_Init, _gettext_NGettext
 ; Link ..........: 
-; Example .......: No
+; Example .......: Yes
 ; ===============================================================================================================================
 Func _gettext_Gettext($sMsgID)
 	If Not $__g_bGettextEnabled Then
@@ -189,7 +189,7 @@ EndFunc   ;==>_gettext_Gettext
 ;                  + as pre-compiled binary builds--for example, here: https://mlocati.github.io/articles/gettext-iconv-windows.html
 ; Related .......: _gettext_Conf, _gettext_Deinit, _gettext_Gettext, _gettext_NGettext
 ; Link ..........: 
-; Example .......: No
+; Example .......: Yes
 ; ===============================================================================================================================
 Func _gettext_Init($iLCID = Default, $eCodePage = Default)
 	; Define locale parameters and check
@@ -315,7 +315,7 @@ EndFunc   ;==>_gettext_Init
 ;                  + for translation, and without it auto-discovery won't work.
 ; Related .......: _gettext_Conf, _gettext_Deinit, _gettext_Init, _gettext_NGettext
 ; Link ..........: 
-; Example .......: No
+; Example .......: Yes
 ; ===============================================================================================================================
 Func _gettext_NGettext($sMsgID1, $sMsgID2, $iNumber)
 	If Not $__g_bGettextEnabled Then
