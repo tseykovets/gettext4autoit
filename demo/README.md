@@ -20,8 +20,10 @@ A project demonstrating the use of [gettext for AutoIt](https://github.com/tseyk
 Extract strings for translation from the source code and create/update a .pot file using the xgettext utility. For example, in UTF-8  encoding::
 
 ```shell
-xgettext -o "demo/locale/messages.pot" -L C --from-code=UTF-8 -k"_" -k"gettext" -k"ngettext:2,3" --package-name="Demo of gettext for AutoIt" demo/main.au3
+xgettext -o "demo/locale/messages.pot" -L C --from-code=UTF-8 -k"_" -k"gettext" -k"ngettext:2,3" --package-name="Demo of gettext for AutoIt" "demo/main.au3"
 ```
+
+The directory structure for the .pot file must already exist.
 
 If the translation file does not yet exist in the project, create a new .po file based on a .pot file using the msginit utility. For example, for Russian (Russia) in UTF-8  encoding:
 
