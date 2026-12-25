@@ -170,7 +170,7 @@ Func GettextLocaleName($iLCID, $iOutputLCID = Default)
 	EndIf
 		$iLCID = Int($iLCID)
 #cs
-	Values ??for the _WinAPI_GetLocaleInfo() function's second parameter that may be useful:
+	Values for the _WinAPI_GetLocaleInfo() function's second parameter that may be useful:
 	$LOCALE_SLANGUAGE - full name of the locale in the language of the calling thread
 	$LOCALE_SENGLANGUAGE - English name of the language
 	$LOCALE_SNATIVELANGNAME - native name of the language
