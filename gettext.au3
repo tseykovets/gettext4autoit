@@ -156,7 +156,7 @@ EndFunc   ;==>_gettext_Gettext
 ; Name ..........: _gettext_Init
 ; Description ...: Initializes the gettext system.
 ; Syntax ........: _gettext_Init ( [$iLCID [, $eCodePage]] )
-; Parameters ....: $iLCID - [optional] A valid Windows locale identifier (LCID) in the form of an integer in decimal notation
+; Parameters ....: $iLCID - [optional] A valid Windows locale identifier (LCID) in the form of an integer decimal or hexadecimal
 ;                  + that uniquely identifies a specific language, region, and cultural setting.
 ;                  + Default is the operation system language based on @MUILang (or @OSLang, if @MUILang is unavailable).
 ;                  $eCodePage - [optional] A gettext translation code page, one of the following values:
@@ -202,9 +202,7 @@ Func _gettext_Init($iLCID = Default, $eCodePage = Default)
 			$iLCID = Dec(@OSLang)
 		EndIf
 	Else
-		If Not IsInt($iLCID) Then
-			$iLCID = Int($iLCID)
-		EndIf
+		$iLCID = Int($iLCID)
 	EndIf
 	If Not _WinAPI_IsValidLocale($iLCID, $LCID_SUPPORTED) Then
 		SetError(1)
