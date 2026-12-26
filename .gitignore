@@ -1,5 +1,4 @@
 *.dll
 *.exe
-*.mo
 *.po~
 demo/config.ini
