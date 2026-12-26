@@ -25,6 +25,8 @@ xgettext -o "demo/locale/messages.pot" -L C --from-code=UTF-8 -k"_" -k"gettext" 
 
 The directory structure for the .pot file must already exist.
 
+The behavior of msginit on Windows regarding character encodings can be unpredictable, so you should manually verify--and, if necessary, correct--the encoding of the `.po` files.
+
 If the translation file does not yet exist in the project, create a new .po file based on a .pot file using the msginit utility. For example, for Russian (Russia) in UTF-8  encoding:
 
 ```shell
