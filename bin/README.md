@@ -1,6 +1,6 @@
 # Binary Components
 
-binary components required to run the demonstration project.
+binary components required to run tests and the demonstration project.
 
 Michele Locati's build of gettext 1.0 and iconv 1.19 for Windows was used during the development process:
 
